@@ -124,3 +124,7 @@ and feature requests only.
 [Event Log]: https://github.com/influxdata/telegraf/tree/master/plugins/inputs/win_eventlog
 [Management Instrumentation]: https://github.com/influxdata/telegraf/tree/master/plugins/inputs/win_wmi
 [Performance Counters]: https://github.com/influxdata/telegraf/tree/master/plugins/inputs/win_perf_counters
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>

@@ -1,5 +1,0 @@
-<clickhouse>
-	<logger>
-		<console>1</console>
-	</logger>
-</clickhouse>
